@@ -30,7 +30,8 @@ Enable Pages in Settings as described above. If the repository already exists, c
 ## Review before publishing
 
 - Confirm career dates, titles, project descriptions and contact/profile links.
-- The portfolio includes the professional email address from the approved resume. It intentionally omits the personal phone number, home address and downloadable resume (the resume contains a phone number).
+- The résumé section links to a PDF hosted on Google Drive. Anyone can download the file, including any personal contact details it contains. Review the PDF before replacing it.
+- To update the résumé, upload a new version of the same Drive file or update both links in `#resume` if the file ID changes. Keep public viewing and downloading enabled.
 - The portfolio uses a local copy of the GitHub profile photo. Replace `tanvir-hossain.jpg` to update it.
 - Add AI project-specific repository URLs once confirmed. The site currently links to the GitHub profile only.
 - Case studies are sanitized summaries of professional contributions, not official BRAC documentation. No internal endpoints, customer records, ticket numbers or sensitive architecture are included.
