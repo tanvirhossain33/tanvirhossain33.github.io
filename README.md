@@ -9,7 +9,7 @@ Open `index.html` in a browser, or run `python -m http.server 8000` in this fold
 ## Publish with GitHub Pages
 
 1. Confirm your GitHub username. For the username `tanvirhossain33`, create a public repository called `tanvirhossain33.github.io` (or use an existing personal Pages repository after checking its contents).
-2. Upload `index.html`, `.nojekyll` and optionally `README.md` to the root of the `main` branch. Do not upload the ZIP itself.
+2. Upload `index.html`, `tanvir-hossain.jpg`, `.nojekyll` and optionally `README.md` to the root of the `main` branch. Do not upload the ZIP itself.
 3. Go to repository **Settings → Pages**. Select **Deploy from a branch**, then **main** and **/(root)**, and save.
 4. Check the deployment status under **Actions**, then open the URL displayed under Settings → Pages. For the personal site above, the expected URL is `https://tanvirhossain33.github.io/`.
 
@@ -19,7 +19,7 @@ Official guide: https://docs.github.com/en/pages/quickstart
 
 ```bash
 git init -b main
-git add index.html .nojekyll README.md
+git add index.html tanvir-hossain.jpg .nojekyll README.md
 git commit -m "Create personal engineering portfolio"
 git remote add origin https://github.com/tanvirhossain33/tanvirhossain33.github.io.git
 git push -u origin main
@@ -31,7 +31,8 @@ Enable Pages in Settings as described above. If the repository already exists, c
 
 - Confirm career dates, titles, project descriptions and contact/profile links.
 - The portfolio includes the professional email address from the approved resume. It intentionally omits the personal phone number, home address and downloadable resume (the resume contains a phone number).
-- Replace the initials avatar with an approved professional portrait if desired. Add AI project-specific repository URLs once confirmed; the site currently links to the GitHub profile only.
+- The portfolio uses a local copy of the GitHub profile photo. Replace `tanvir-hossain.jpg` to update it.
+- Add AI project-specific repository URLs once confirmed. The site currently links to the GitHub profile only.
 - Case studies are sanitized summaries of professional contributions, not official BRAC documentation. No internal endpoints, customer records, ticket numbers or sensitive architecture are included.
 - AI benchmark metrics are from the author's learning project, not production savings. AI projects are separated from professional employment.
 - Update the experience totals as time passes. No ongoing courses are listed.
